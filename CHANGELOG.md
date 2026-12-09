@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.10.1](https://github.com/moulibheemaneti/dart_husky/compare/dart_husky-v1.10.0...dart_husky-v1.10.1) (2026-12-09)
+
+
+### Miscellaneous
+
+* **deps:** upgrade flutter to 3.50.2 and all packages ([#37](https://github.com/moulibheemaneti/dart_husky/issues/37)) ([19d4adb](https://github.com/moulibheemaneti/dart_husky/commit/19d4adbf3f2c45ae9fb4cb1ec685b3aa495eee3f))
+
 ## [1.10.0](https://github.com/moulibheemaneti/dart_husky/compare/dart_husky-v1.9.5...dart_husky-v1.10.0) (2026-11-26)
 
 
